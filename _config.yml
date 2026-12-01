@@ -1,0 +1,6 @@
+title: "DevOps Interview Questions and Answers: SRE, Kubernetes, CI/CD, Terraform and Linux (2027 Edition)"
+description: "DevOps and SRE interview questions with answers: Linux, networking, Docker, Kubernetes debugging, Gateway API, CI/CD and deployment strategies, Terraform and OpenTofu, observability, SLOs and error budgets, incident response, cloud and troubleshooting scenarios."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

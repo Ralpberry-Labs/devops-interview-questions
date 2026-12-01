@@ -1,0 +1,22 @@
+{
+  "description": "DevOps and SRE interview questions with answers: Linux, networking, Docker, Kubernetes debugging, Gateway API, CI/CD and deployment strategies, Terraform and OpenTofu, observability, SLOs and error budgets, incident response, cloud and troubleshooting scenarios.",
+  "topics": [
+    "devops",
+    "devops-interview-questions",
+    "sre",
+    "site-reliability-engineering",
+    "interview-questions",
+    "kubernetes",
+    "docker",
+    "terraform",
+    "ci-cd",
+    "linux",
+    "observability",
+    "cloud",
+    "interview-preparation",
+    "platform-engineering",
+    "aws",
+    "self-hosted"
+  ],
+  "pages": true
+}
